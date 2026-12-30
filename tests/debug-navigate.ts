@@ -2,7 +2,7 @@
  * Debug navigate response structure
  */
 
-const API_KEY = 'f94a74fa-bcdf-429f-97b0-37b7a1df6ab2';
+const API_KEY = process.env.AGI_API_KEY || 'your-api-key';
 
 async function testNavigate() {
   // Create session
